@@ -1,0 +1,1 @@
+"""Nonprofit page monitor package."""
